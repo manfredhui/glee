@@ -63,3 +63,9 @@ display_df = filtered.rename(
 )[["Song", "Original Artist", "Performed By", "Season", "Episode"]].reset_index(drop=True)
 
 st.dataframe(display_df, use_container_width=True, height=650)
+
+st.caption(
+    "Song data from [Wikipedia](https://en.wikipedia.org/wiki/Lists_of_songs_in_Glee), "
+    "licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). "
+    "Unofficial fan project, not affiliated with Fox or the makers of Glee."
+)
