@@ -1,0 +1,103 @@
+# Hand-made fixes for YouTube Music links. fetch_ytmusic.py never touches this
+# file, and anything here wins over ytmusic_links.yaml. The app picks up
+# changes when you refresh the page.
+#
+# Key: "Song title|Original artist", exactly as in glee_songs.yaml (the same
+#      keys used in ytmusic_links.yaml). Fixes every performance of that song.
+#      To fix just one performance, add the episode as well:
+#      "Song title|Original artist|Episode"
+#      and if two performances share an episode, add the performers too:
+#      "Song title|Original artist|Episode|Performed by"
+# glee / original: a YouTube Music link (copy it from Share), a bare video ID,
+#      or null to hide that link. Leave a field out to keep the automatic match.
+#
+# Examples:
+# "Respect|Aretha Franklin":
+#   original: https://music.youtube.com/watch?v=9iayJ8u4Qew
+#   glee: null
+#
+# "I Kissed a Girl|Katy Perry|1. \"Pilot\"":
+#   glee: https://music.youtube.com/watch?v=VIDEO_ID
+
+# Emma's Season 1 performance was never released; the only Glee track is
+# Sunshine's from Season 2.
+"All by Myself|Eric Carmen|2. \"Showmance\"":
+  glee: null
+
+# --- Songs where several performances matched one Glee track (checked by album) ---
+
+# Different songs with the same title: point each at its own recording.
+"Somebody to Love|Justin Bieber":
+  glee: VunoVMzGM_4  # Volume 5 (Comeback)
+"America|Neil Diamond":
+  glee: 0h-AwkD--_U  # City of Angels
+"Home|The Wiz":
+  glee: pgu8UUWHJx4  # Volume 3 Showstoppers, with Kristin Chenoweth
+"Home|Michael Bublé":
+  glee: TXFdhXcs0PU  # Complete Season Three
+"Smile|Nat King Cole":
+  glee: 76s1FpsT14Q  # Volume 2; best guess, the other Volume 2 "Smile" is Lily Allen's
+"Sing!|A Chorus Line":
+  glee: hHHhmoRXbpE  # Complete Season Two
+"Sing|Ed Sheeran":
+  glee: 93rCGVbIkfU  # Loser Like Me
+"Stronger (What Doesn't Kill You)|Kelly Clarkson":
+  glee: KBqUxm7dQeQ  # What Doesn't Kill You (Stronger), Complete Season Three
+"Just the Way You Are|Billy Joel":
+  glee: inG1bE64j6M  # Movin' Out
+"Let Me Love You|Mario":
+  glee: iRGTQ49QTiU  # Complete Season Three
+
+# Same song performed again later: the later performance has its own recording.
+"I'm the Greatest Star|Funny Girl|2. \"I Am Unicorn\"":
+  glee: 197PsQIu2SI  # Complete Season Three (Kurt)
+"I'm the Greatest Star|Funny Girl|17. \"Opening Night\"":
+  glee: 3KTjIyrgh4M  # Opening Night (Rachel)
+"Loser like Me (Acoustic)|Original composition":
+  glee: 5mEQ8SbheYI  # Season 5 Version
+"Don't Stop Believin'|Journey|22. \"Journey to Regionals\"":
+  glee: NSBnn5Ag8ps  # Regionals Version
+"Don't Stop Believin'|Journey|13. \"New Directions\"":
+  glee: 8mpu_7tlGrI  # Season 5 Version
+"I Kissed a Girl|Katy Perry|12. \"2009\"":
+  glee: Azug6MCljEQ  # 2009
+"Keep Holding On|Avril Lavigne|12. \"100\"":
+  glee: Lqjkonp4Qgc  # Season 5 Version
+"I'll Stand by You|The Pretenders|10. \"Ballad\"":
+  glee: Bip8jlDVsOA  # Volume 2 (Finn)
+"I'll Stand by You|The Pretenders|3. \"The Quarterback\"":
+  glee: _zC6SOapPkY  # The Quarterback (Mercedes)
+"Toxic|Britney Spears|12. \"100\"":
+  glee: SWlrhsP4HU4  # Season 5 Version
+"Raise Your Glass|Pink|12. \"100\"":
+  glee: VrvCxJbkGfc  # Season 5 Version
+"Valerie|Mark Ronson feat. Amy Winehouse|12. \"100\"":
+  glee: n9hexCRiGco  # Season 5 Version
+"Defying Gravity|Wicked|12. \"100\"":
+  glee: BxbQzUYzkpY  # Season 5 Version
+
+# Performances with no recording of their own on YouTube Music: hide the link.
+"Don't Stop Believin'|Journey|5. \"The Rhodes Not Taken\"":
+  glee: null
+"Don't Stop Believin'|Journey|13. \"Sectionals\"":
+  glee: null  # Haverbrook Deaf Choir
+"Don't Stop Believin'|Journey|19. \"Sweet Dreams\"":
+  glee: null
+"Don't Stop Believin'|Journey|12. \"2009\"":
+  glee: null
+"I Kissed a Girl|Katy Perry|1. \"Pilot\"":
+  glee: null
+"Piano Man|Billy Joel|19. \"Dream On\"":
+  glee: null  # only the Season 5 (Movin' Out) recording exists
+"Daydream Believer|The Monkees|19. \"Dream On\"":
+  glee: null  # only the Season 6 (Dreams Come True) recording exists
+"Tonight|West Side Story|4. \"Preggers\"":
+  glee: null  # only the Season 3 recording exists
+"You're the One That I Want|Grease|1. \"Pilot\"":
+  glee: null  # only the Season 4 (Glease) recording exists
+"You're the One That I Want|Grease|11. \"Hairography\"":
+  glee: null
+"Proud Mary|Ike and Tina Turner|13. \"Sectionals\"":
+  glee: null  # Jane Addams Girls Choir
+"And I Am Telling You I'm Not Going|Dreamgirls|13. \"Sectionals\"|Jane Addams Girls Choir":
+  glee: null
